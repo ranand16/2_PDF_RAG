@@ -1,4 +1,4 @@
-module github.com/crisecheverria/simple-rag-golang-youtube
+module 2_RAG
 
 go 1.25.1
 
